@@ -1,23 +1,22 @@
 {
-  "boletim": "218",
+  "boletim": "219",
   "ano": "2026",
-  "data_verificacao": "2026-11-28T04:32:59.883868",
+  "data_verificacao": "2026-12-01T11:30:28.309076",
   "mencoes_encontradas": true,
   "mencoes": {
-    "524380": [
-      "524380 MAJ HEROTILDES                                                 29/11 07:30 a 07:30 (24h0min)"
-    ],
-    "HEROTILDES": [
-      "524380 MAJ HEROTILDES                                                 29/11 07:30 a 07:30 (24h0min)"
-    ],
     "DAL": [
-      "3.4.1.2 NOTA Nº 27944 - DAL",
-      "Apoio Logístico - DAL."
+      "Modalidade                    **Não se aplica**",
+      "Observação                    Curso realizado na modalidade de ensino",
+      "3. MODALIDADES E VAGAS",
+      "c) As largadas das modalidades de natação e corrida ocorrerão",
+      "modalidades."
     ]
   },
   "secoes_publicadas": [
     "2. ENSINO E INSTRUÇÃO",
     "3. ASSUNTOS GERAIS E ADMINISTRATIVOS",
-    "4. JUSTIÇA E DISCIPLINA"
+    "1. FINALIDADE",
+    "3. MODALIDADES E VAGAS",
+    "4. DINÂMICA DO DESAFIO"
   ]
 }
