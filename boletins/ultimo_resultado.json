@@ -1,22 +1,22 @@
 {
-  "boletim": "219",
+  "boletim": "220",
   "ano": "2026",
-  "data_verificacao": "2026-12-01T11:30:28.309076",
+  "data_verificacao": "2026-12-02T18:00:39.603840",
   "mencoes_encontradas": true,
   "mencoes": {
     "DAL": [
-      "Modalidade                    **Não se aplica**",
-      "Observação                    Curso realizado na modalidade de ensino",
-      "3. MODALIDADES E VAGAS",
-      "c) As largadas das modalidades de natação e corrida ocorrerão",
-      "modalidades."
+      "3.5.1.1 NOTA Nº 27168 - DAL",
+      "NOTA Nº 139/2026 - QCG/DAL",
+      "3.5.1.2 NOTA Nº 28096 - DAL",
+      "Nota Nº 018/2026 - QCG/DAL",
+      "Apoio Logístico (DAL)."
+    ],
+    "DIRETORIA DE APOIO LOG": [
+      "brevidade possível, a Diretoria de Apoio Logístico (DAL), para"
     ]
   },
   "secoes_publicadas": [
     "2. ENSINO E INSTRUÇÃO",
-    "3. ASSUNTOS GERAIS E ADMINISTRATIVOS",
-    "1. FINALIDADE",
-    "3. MODALIDADES E VAGAS",
-    "4. DINÂMICA DO DESAFIO"
+    "3. ASSUNTOS GERAIS E ADMINISTRATIVOS"
   ]
 }
