@@ -1,22 +1,12 @@
 {
-  "boletim": "220",
+  "boletim": "221",
   "ano": "2026",
-  "data_verificacao": "2026-12-02T18:00:39.603840",
-  "mencoes_encontradas": true,
-  "mencoes": {
-    "DAL": [
-      "3.5.1.1 NOTA Nº 27168 - DAL",
-      "NOTA Nº 139/2026 - QCG/DAL",
-      "3.5.1.2 NOTA Nº 28096 - DAL",
-      "Nota Nº 018/2026 - QCG/DAL",
-      "Apoio Logístico (DAL)."
-    ],
-    "DIRETORIA DE APOIO LOG": [
-      "brevidade possível, a Diretoria de Apoio Logístico (DAL), para"
-    ]
-  },
+  "data_verificacao": "2026-12-03T21:59:03.341165",
+  "mencoes_encontradas": false,
+  "mencoes": {},
   "secoes_publicadas": [
     "2. ENSINO E INSTRUÇÃO",
-    "3. ASSUNTOS GERAIS E ADMINISTRATIVOS"
+    "3. ASSUNTOS GERAIS E ADMINISTRATIVOS",
+    "4. JUSTIÇA E DISCIPLINA"
   ]
 }
