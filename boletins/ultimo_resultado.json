@@ -1,23 +1,18 @@
 {
-  "boletim": "222",
+  "boletim": "223",
   "ano": "2026",
-  "data_verificacao": "2026-12-04T11:26:30.139680",
+  "data_verificacao": "2026-12-05T04:04:45.354084",
   "mencoes_encontradas": true,
   "mencoes": {
-    "DAL": [
-      "Modalidade",
-      "Modalidade                 **Não se aplica**",
-      "Observação                 Realizado na modalidade de ensino a distância,",
-      "3.7.1.6 NOTA Nº 28354 - DAL",
-      "e encaminhem a entrega à Diretoria de Apoio Logístico (DAL), na"
+    "524380": [
+      "524380 MAJ HEROTILDES                                                    06/12 07:30 a 07:30 (24h0min)"
     ],
-    "DIRETORIA DE APOIO LOG": [
-      "e encaminhem a entrega à Diretoria de Apoio Logístico (DAL), na"
+    "HEROTILDES": [
+      "524380 MAJ HEROTILDES                                                    06/12 07:30 a 07:30 (24h0min)"
     ]
   },
   "secoes_publicadas": [
     "2. ENSINO E INSTRUÇÃO",
-    "3. ASSUNTOS GERAIS E ADMINISTRATIVOS",
-    "4. JUSTIÇA E DISCIPLINA"
+    "3. ASSUNTOS GERAIS E ADMINISTRATIVOS"
   ]
 }
