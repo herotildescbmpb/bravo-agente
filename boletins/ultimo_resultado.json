@@ -1,11 +1,28 @@
 {
-  "boletim": "224",
+  "boletim": "225",
   "ano": "2026",
-  "data_verificacao": "2026-12-09T07:28:55.377741",
-  "mencoes_encontradas": false,
-  "mencoes": {},
+  "data_verificacao": "2026-12-10T11:06:04.798691",
+  "mencoes_encontradas": true,
+  "mencoes": {
+    "524380": [
+      "524380 MAJ HEROTILDES                                                    10/12 07:30 a 07:30 (24h0min)"
+    ],
+    "HEROTILDES": [
+      "524380 MAJ HEROTILDES                                                    10/12 07:30 a 07:30 (24h0min)"
+    ],
+    "DAL": [
+      "modalidade mais adequada para aplicação da capacitação na regional,",
+      "modalidade seria viável, a depender da estruturação e do formato que",
+      "3.1.2.1 NOTA Nº 28552 - DAL",
+      "3.1.2.3 NOTA Nº 28566 - DAL",
+      "NOTA Nº 145/2026 - QCG/DAL"
+    ]
+  },
   "secoes_publicadas": [
     "2. ENSINO E INSTRUÇÃO",
-    "3. ASSUNTOS GERAIS E ADMINISTRATIVOS"
+    "3. ASSUNTOS GERAIS E ADMINISTRATIVOS",
+    "1. QOEM",
+    "2. QOE",
+    "4. JUSTIÇA E DISCIPLINA"
   ]
 }
