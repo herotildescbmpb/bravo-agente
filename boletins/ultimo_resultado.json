@@ -1,28 +1,40 @@
 {
-  "boletim": "225",
+  "boletim": "226",
   "ano": "2026",
-  "data_verificacao": "2026-12-10T11:06:04.798691",
+  "data_verificacao": "2026-12-11T11:55:38.085912",
   "mencoes_encontradas": true,
   "mencoes": {
     "524380": [
-      "524380 MAJ HEROTILDES                                                    10/12 07:30 a 07:30 (24h0min)"
+      "524380-7 MAJ BM QOEM HEROTILDES OLIVEIRA WANDERLEY DE ARAUJO"
+    ],
+    "524.380": [
+      "4. MAJ QOEM 524.380-7 HEROTILDES OLIVEIRA WANDERLEY DE ARAÚJO"
     ],
     "HEROTILDES": [
-      "524380 MAJ HEROTILDES                                                    10/12 07:30 a 07:30 (24h0min)"
+      "4. MAJ QOEM 524.380-7 HEROTILDES OLIVEIRA WANDERLEY DE ARAÚJO",
+      "524380-7 MAJ BM QOEM HEROTILDES OLIVEIRA WANDERLEY DE ARAUJO"
+    ],
+    "WANDERLEY DE ARAÚJO": [
+      "4. MAJ QOEM 524.380-7 HEROTILDES OLIVEIRA WANDERLEY DE ARAÚJO"
     ],
     "DAL": [
-      "modalidade mais adequada para aplicação da capacitação na regional,",
-      "modalidade seria viável, a depender da estruturação e do formato que",
-      "3.1.2.1 NOTA Nº 28552 - DAL",
-      "3.1.2.3 NOTA Nº 28566 - DAL",
-      "NOTA Nº 145/2026 - QCG/DAL"
+      "SES 908.187-9 Idalmo Kleber Gama Júnior",
+      "4.2.1 MEDALHA",
+      "Medalha                    MÉRITO BOMBEIRO MILITAR ARISTARCO PESSOA C. DE",
+      "Art. 1º – Conceder a “MEDALHA DO VALOR BOMBEIRO MILITAR – 3º GRAU” aos",
+      "Medalha                    MEDALHA DO VALOR BOMBEIRO MILITAR - 3º GRAU -"
+    ],
+    "526015": [
+      "526015-9 MAJ BM QOEM ALEX CAMPOS ARAUJO",
+      "6. MAJ QOEM 526015 - 9 ALEX CAMPOS ARAUJO",
+      "526015-9 MAJ BM QOEM ALEX CAMPOS ARAUJO"
     ]
   },
   "secoes_publicadas": [
     "2. ENSINO E INSTRUÇÃO",
     "3. ASSUNTOS GERAIS E ADMINISTRATIVOS",
-    "1. QOEM",
-    "2. QOE",
+    "2. QOE POSTO VAGAS CRITÉRIOS",
+    "1. INFORMAÇÕES DO EVENTO",
     "4. JUSTIÇA E DISCIPLINA"
   ]
 }
