@@ -1,40 +1,21 @@
 {
-  "boletim": "226",
+  "boletim": "227",
   "ano": "2026",
-  "data_verificacao": "2026-12-11T11:55:38.085912",
+  "data_verificacao": "2026-12-12T12:11:04.498712",
   "mencoes_encontradas": true,
   "mencoes": {
-    "524380": [
-      "524380-7 MAJ BM QOEM HEROTILDES OLIVEIRA WANDERLEY DE ARAUJO"
-    ],
-    "524.380": [
-      "4. MAJ QOEM 524.380-7 HEROTILDES OLIVEIRA WANDERLEY DE ARAÚJO"
-    ],
-    "HEROTILDES": [
-      "4. MAJ QOEM 524.380-7 HEROTILDES OLIVEIRA WANDERLEY DE ARAÚJO",
-      "524380-7 MAJ BM QOEM HEROTILDES OLIVEIRA WANDERLEY DE ARAUJO"
-    ],
-    "WANDERLEY DE ARAÚJO": [
-      "4. MAJ QOEM 524.380-7 HEROTILDES OLIVEIRA WANDERLEY DE ARAÚJO"
-    ],
     "DAL": [
-      "SES 908.187-9 Idalmo Kleber Gama Júnior",
-      "4.2.1 MEDALHA",
-      "Medalha                    MÉRITO BOMBEIRO MILITAR ARISTARCO PESSOA C. DE",
-      "Art. 1º – Conceder a “MEDALHA DO VALOR BOMBEIRO MILITAR – 3º GRAU” aos",
-      "Medalha                    MEDALHA DO VALOR BOMBEIRO MILITAR - 3º GRAU -"
-    ],
-    "526015": [
-      "526015-9 MAJ BM QOEM ALEX CAMPOS ARAUJO",
-      "6. MAJ QOEM 526015 - 9 ALEX CAMPOS ARAUJO",
-      "526015-9 MAJ BM QOEM ALEX CAMPOS ARAUJO"
+      "Diretorias|DAL",
+      "Modalidade",
+      "Modalidade",
+      "Modalidade",
+      "Modalidade"
     ]
   },
   "secoes_publicadas": [
     "2. ENSINO E INSTRUÇÃO",
     "3. ASSUNTOS GERAIS E ADMINISTRATIVOS",
-    "2. QOE POSTO VAGAS CRITÉRIOS",
-    "1. INFORMAÇÕES DO EVENTO",
-    "4. JUSTIÇA E DISCIPLINA"
+    "4. JUSTIÇA E DISCIPLINA",
+    "6. ALEXANDRE MOREIRA"
   ]
 }
