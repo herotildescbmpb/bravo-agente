@@ -1,21 +1,23 @@
 {
-  "boletim": "227",
+  "boletim": "228",
   "ano": "2026",
-  "data_verificacao": "2026-12-12T12:11:04.498712",
+  "data_verificacao": "2026-12-15T16:24:54.906828",
   "mencoes_encontradas": true,
   "mencoes": {
     "DAL": [
-      "Diretorias|DAL",
-      "Modalidade",
-      "Modalidade",
-      "Modalidade",
-      "Modalidade"
+      "Diretoria de Apoio Logísitco - DAL, 10 (dez) dias de férias",
+      "DAL, no dia 03 de dezembro de 2026 (quinta- feira), após término de 30",
+      "§ 2º As diferentes modalidades de investigação poderão possuir",
+      "modalidade.",
+      "específica adequada às características dessa modalidade de sinistro."
+    ],
+    "DIRETORIA DE APOIO LOG": [
+      "Diretoria de Apoio Logísitco - DAL, 10 (dez) dias de férias",
+      "(GMR) referenciado, classificado na Diretoria de Apoio Logísitco -"
     ]
   },
   "secoes_publicadas": [
     "2. ENSINO E INSTRUÇÃO",
-    "3. ASSUNTOS GERAIS E ADMINISTRATIVOS",
-    "4. JUSTIÇA E DISCIPLINA",
-    "6. ALEXANDRE MOREIRA"
+    "3. ASSUNTOS GERAIS E ADMINISTRATIVOS"
   ]
 }
