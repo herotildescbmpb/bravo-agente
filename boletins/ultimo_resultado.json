@@ -1,20 +1,17 @@
 {
-  "boletim": "229",
+  "boletim": "230",
   "ano": "2026",
-  "data_verificacao": "2026-12-16T10:04:54.539236",
+  "data_verificacao": "2026-12-17T03:02:03.523209",
   "mencoes_encontradas": true,
   "mencoes": {
     "DAL": [
-      "3.4.2.1 NOTA Nº 28953 - DAL",
-      "NOTA Nº 146/2026 - QCG/DAL",
-      "523741-6 3º SGT BM QPC ADALBERTO RODRIGUES DA SILVA JUNIOR",
-      "4.1.1.1 NOTA Nº 29097 - DAL",
-      "PORTARIA Nº 019/2026 - DAL/QCG"
+      "§ 2º As diferentes modalidades de investigação poderão possuir",
+      "modalidade.",
+      "específica adequada às características dessa modalidade de sinistro."
     ]
   },
   "secoes_publicadas": [
     "2. ENSINO E INSTRUÇÃO",
-    "3. ASSUNTOS GERAIS E ADMINISTRATIVOS",
-    "4. JUSTIÇA E DISCIPLINA"
+    "3. ASSUNTOS GERAIS E ADMINISTRATIVOS"
   ]
 }
