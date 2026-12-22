@@ -1,35 +1,15 @@
 {
-  "boletim": "232",
+  "boletim": "233",
   "ano": "2026",
-  "data_verificacao": "2026-12-19T01:54:34.024994",
+  "data_verificacao": "2026-12-22T03:41:41.102761",
   "mencoes_encontradas": true,
   "mencoes": {
-    "KEOMA": [
-      "521291-0 CEL BM QOEM KEOMA DO NASCIMENTO SILVA",
-      "521291-0, KEOMA DO NASCIMENTO SILVA, em decorrência de sua exoneração",
-      "521291-0 CEL BM QOEM KEOMA DO NASCIMENTO SILVA",
-      "CEL QOEM KEOMA DO NASCIMENTO SILVA | 5212910 | DIRETOR DE APOIO",
-      "521291-0 CEL BM QOEM KEOMA DO NASCIMENTO SILVA"
-    ],
     "DAL": [
-      "Modalidade",
-      "Modalidade                 Especialização",
-      "Modalidade",
-      "Diretoria de Apoio Logístico - DAL, 30 (trinta) dias de férias",
-      "do Teste de Aptidão Física (TAF) 2026.2, na modalidade corrida,"
-    ],
-    "DIRETORIA DE APOIO LOG": [
-      "Diretoria de Apoio Logístico - DAL, 30 (trinta) dias de férias",
-      "2026, na Diretoria de Apoio Logístico (DAL), o CEL BM QOEM, matrícula"
-    ],
-    "526015": [
-      "MAJ QOEM ALEX CAMPOS ARAUJO | 5260159 | AJUDANTE DE ORDEM DO COMANDO",
-      "526015-9 MAJ BM QOEM ALEX CAMPOS ARAUJO"
+      "DAL, 04 (quatro) meses de Licença Especial, referente ao 3º decênio,"
     ]
   },
   "secoes_publicadas": [
     "2. ENSINO E INSTRUÇÃO",
-    "3. ASSUNTOS GERAIS E ADMINISTRATIVOS",
-    "4. JUSTIÇA E DISCIPLINA"
+    "3. ASSUNTOS GERAIS E ADMINISTRATIVOS"
   ]
 }
