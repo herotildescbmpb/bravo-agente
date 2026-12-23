@@ -1,15 +1,20 @@
 {
-  "boletim": "233",
+  "boletim": "234",
   "ano": "2026",
-  "data_verificacao": "2026-12-22T03:41:41.102761",
+  "data_verificacao": "2026-12-23T03:06:47.003616",
   "mencoes_encontradas": true,
   "mencoes": {
     "DAL": [
-      "DAL, 04 (quatro) meses de Licença Especial, referente ao 3º decênio,"
+      "LOGISTICO (DAL) do CBMPB.",
+      "Local de Trabalho         DAL",
+      "4.2.1 MEDALHA",
+      "Art. 2º - A medalha foi entregue na solenidade alusiva ao aniversário",
+      "Medalha                    MÉRITO BOMBEIRO MILITAR ARISTARCO PESSOA C. DE"
     ]
   },
   "secoes_publicadas": [
     "2. ENSINO E INSTRUÇÃO",
-    "3. ASSUNTOS GERAIS E ADMINISTRATIVOS"
+    "3. ASSUNTOS GERAIS E ADMINISTRATIVOS",
+    "4. JUSTIÇA E DISCIPLINA"
   ]
 }
